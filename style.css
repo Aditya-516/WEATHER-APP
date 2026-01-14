@@ -1,0 +1,117 @@
+/* google font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+/* reset css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* body background */
+body {
+    min-height: 100vh;
+    background-image: linear-gradient(to right, #1548d5 0%, #00f2fe 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+/* main container */
+.container {
+    width: 100%;
+    max-width: 380px;
+    margin-bottom: 20px;
+}
+
+.weather-container {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 25px;
+    backdrop-filter: blur(10px);
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.temp {
+    font-size: 3.5rem;
+    font-weight: 600;
+}
+
+.location {
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+.time {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    margin-top: 5px;
+}
+
+.condition {
+    margin-top: 15px;
+}
+
+.condition p:first-child {
+    font-size: 2.5rem;
+}
+
+.condition p:last-child {
+    font-size: 1.1rem;
+    text-transform: capitalize;
+}
+
+nav {
+    width: 100%;
+    max-width: 380px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+}
+
+.search-area {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 12px 15px;
+    border-radius: 30px;
+    font-size: 0.95rem;
+    margin-top: 20px;
+}
+
+button {
+    padding: 12px 20px;
+    border-radius: 30px;
+    margin-top: 20px;
+    border: none;
+    background: #ffffff;
+    color: #4facfe;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #4facfe;
+    color: #ffffff;
+    transform: scale(1.05);
+}
+
+@media(max-width: 420px) {
+    .temp p {
+        font-size: 3rem;
+    }
+}
+
+#weather-icon {
+    width: 64px;
+    height: 64px;
+    object-fit: contain; /* Ensures the icon fits without distortion */
+}

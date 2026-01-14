@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEATHER APP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="weather-container">
+            <div class="temp">
+                <p>Loading...</p>
+            </div>
+            <div class="location">
+                <p>Delhi</p>
+            </div>
+            <div class="time">
+                <p>Loading...</p>
+            </div>
+            <div class="condition">
+                <p class="logo"><img id="weather-icon" alt="Weather Icon"></p>
+                <p class="local-condition">Loading...</p>
+            </div>
+        </div>
+        <nav>
+            <form action="">
+                <label for="weather-location"></label>
+                <input type="text" name="location" id="weather-location" placeholder="Enter the location here"
+                    class="search-area">
+                <button type="submit">Search</button>
+            </form>
+        </nav>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
