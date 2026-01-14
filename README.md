@@ -16,4 +16,4 @@ It fetches real-time weather data using WeatherAPI.
 - WeatherAPI
 
 ## Live Demo
-(Add GitHub Pages link here)
+(https://aditya-516.github.io/weather-app/)
