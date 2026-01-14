@@ -1,0 +1,19 @@
+# Weather App 🌦️
+
+A simple weather application built using HTML, CSS, and JavaScript.
+It fetches real-time weather data using WeatherAPI.
+
+## Features
+- Search weather by city
+- Temperature & condition display
+- Weather condition icon
+- Clean responsive UI
+
+## Tech Stack
+- HTML
+- CSS
+- JavaScript
+- WeatherAPI
+
+## Live Demo
+(Add GitHub Pages link here)
